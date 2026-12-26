@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Pão da Vida | Padaria e Confeitaria em Campo Grande</title>
+<meta name="description" content="Padaria Panificadora e Confeitaria Pão da Vida, Amambai, Campo Grande. Veja o que tem e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--pet:#0f2a33;--pet-e:#0a1c23;--gema:#f2b632;--crosta:#c8742e;--crosta-e:#6e3510;--creme:#f8efdc;--tinta:#13242a;--m:clamp(20px,5vw,56px)}
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%;height:auto}
+html,body{overflow-x:clip}
+body{font-family:'Instrument Sans',sans-serif;background:var(--creme);color:var(--tinta);line-height:1.5;font-size:17px}
+h1,h2,h3{font-family:'Bowlby One',sans-serif;font-weight:400;line-height:1.08;letter-spacing:.005em}
+section{padding:76px var(--m)}
+.in{max-width:1160px;margin:0 auto}
+.lbl{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:16px;display:block}
+.btn{display:inline-block;padding:16px 28px;background:var(--gema);color:var(--pet-e);font-weight:700;text-decoration:none;border:3px solid var(--pet-e);box-shadow:5px 5px 0 var(--crosta);font-size:17px}
+.btn.cl{background:transparent;color:var(--creme);border-color:var(--creme);box-shadow:none}
+/* topo */
+.hero{background:var(--pet);color:var(--creme);display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden}
+.hero .ph{aspect-ratio:4/3.3;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+.hero .tx{padding:36px var(--m) 56px}
+.hero .lbl{color:var(--gema)}
+.hero h1{font-size:clamp(44px,12.4vw,108px);color:var(--gema);margin-bottom:20px;text-transform:uppercase}
+.hero p{max-width:34ch;font-size:19px;margin-bottom:28px}
+.hero .bt{display:flex;gap:14px;flex-wrap:wrap}
+@media(min-width:860px){.hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);min-height:min(90vh,840px)}.hero .ph{order:2;aspect-ratio:auto;height:100%}.hero .tx{align-self:center;padding:60px var(--m)}}
+.faixa{background:var(--gema);color:var(--pet-e);padding:22px var(--m);border-block:3px solid var(--pet-e)}
+.faixa .in{display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:center;text-align:center}
+.faixa b{font-family:'Bowlby One';font-size:48px;line-height:1}
+.faixa span{font-weight:700;font-size:18px;max-width:30ch;text-align:left}
+/* vitrine */
+.vit h2{font-size:clamp(34px,8.4vw,66px);margin-bottom:14px;color:var(--pet)}
+.vit .lbl{color:var(--crosta-e)}
+.vit .sub{margin-bottom:38px;max-width:46ch}
+.cards{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}.card:last-child .pic{border-bottom:0;border-right:3px solid var(--pet-e);aspect-ratio:auto;min-height:340px}}
+.card{background:#fff;border:3px solid var(--pet-e);box-shadow:8px 8px 0 var(--pet);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/4.3;overflow:hidden;border-bottom:3px solid var(--pet-e)}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1;justify-content:center}
+.num{font-family:'Bowlby One';color:var(--crosta);font-size:20px}
+.card h3{font-size:26px;color:var(--pet)}
+.btn-card{align-self:flex-start;margin-top:10px;padding:13px 22px;background:var(--pet);color:var(--gema);font-weight:700;text-decoration:none;border:3px solid var(--pet-e);box-shadow:4px 4px 0 var(--gema)}
+/* casa */
+.casa{background:var(--crosta-e);color:var(--creme)}
+.casa .in{display:grid;gap:34px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media(min-width:860px){.casa .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.casa .pic{border:3px solid var(--gema);overflow:hidden}
+.casa .pic img{width:100%}
+.casa .lbl{color:var(--gema)}
+.casa h2{font-size:clamp(32px,7.6vw,56px);margin-bottom:18px;color:var(--gema)}
+.casa p{font-size:19px;max-width:32ch}
+.casa address{font-style:normal;margin-top:22px;font-weight:700}
+/* galeria */
+.gal h2{font-size:clamp(32px,7.6vw,56px);margin-bottom:30px;color:var(--pet)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.g{overflow:hidden;border:3px solid var(--pet-e);aspect-ratio:1/1.1}
+.g img{width:100%;height:100%;object-fit:cover}
+.g0,.g3{grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:860px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.g0,.g3{grid-column:auto;aspect-ratio:1/1.1}}
+/* depoimentos */
+.dep{background:var(--pet);color:var(--creme)}
+.dep .lbl{color:var(--gema)}
+.dep h2{font-size:clamp(32px,7.6vw,56px);margin-bottom:30px;color:var(--creme)}
+.dgrid{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.dgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dep blockquote{background:var(--creme);color:var(--tinta);border:3px solid var(--gema);box-shadow:7px 7px 0 var(--crosta);padding:28px;font-size:19px}
+.dep cite{display:block;margin-top:18px;font-style:normal;font-weight:700;color:var(--crosta-e)}
+/* pedido */
+.ped{background:var(--gema)}
+.ped .lbl{color:var(--pet-e)}
+.ped h2{font-size:clamp(32px,7.6vw,56px);margin-bottom:12px;color:var(--pet-e)}
+.ped form{max-width:680px;margin-top:24px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}
+.ped legend{font-weight:700;margin-bottom:12px}
+.ped fieldset label{display:flex;gap:12px;align-items:center;padding:14px 16px;border:3px solid var(--pet-e);background:var(--creme);color:var(--tinta);font-weight:600}
+.ped label:has(input[type=checkbox]:checked){background:var(--pet);border-color:var(--pet-e);color:var(--gema)}
+.ped label:has(:focus-visible){outline:3px solid var(--pet-e);outline-offset:3px}
+.ped input[type=text]{padding:14px;font:inherit;border:3px solid var(--pet-e);background:#fff;color:var(--tinta);margin:8px 0 18px}
+.ped [data-msg]{background:var(--creme);border:3px dashed var(--pet-e);padding:16px;margin-bottom:22px}
+.ped .btn-env{display:inline-block;padding:16px 28px;background:var(--pet);color:var(--gema);font-weight:700;text-decoration:none;border:3px solid var(--pet-e);box-shadow:5px 5px 0 var(--crosta-e)}
+/* dúvidas */
+.duv h2{font-size:clamp(32px,7.6vw,56px);margin-bottom:28px;color:var(--pet)}
+details{border-top:3px solid var(--pet-e);padding:14px 0;max-width:760px}
+details:last-of-type{border-bottom:3px solid var(--pet-e)}
+summary{font-family:'Bowlby One';font-size:19px;color:var(--pet)}
+details p{margin:6px 0 10px;max-width:60ch}
+/* horário */
+.hor{background:var(--pet-e);color:var(--creme)}
+.hor h2{font-size:clamp(32px,7.6vw,56px);margin-bottom:26px;color:var(--gema)}
+.hor ul{list-style:none;padding:0;max-width:480px}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #2f5260}
+.hor .end{margin-top:30px;font-weight:700}
+.hor .btn{margin-top:26px}
+footer{background:var(--pet-e);color:#9bb3bb;padding:0 var(--m) 120px;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;text-align:center;background:var(--gema);color:var(--pet-e);font-weight:700;padding:16px;border:3px solid var(--pet-e);box-shadow:4px 4px 0 var(--pet-e);text-decoration:none;transform:translateY(180%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:860px){.fixo{left:auto;width:260px}}
+</style></head><body>
+<header class="hero">
+ <div class="ph"><img src="img/fl-empanadas.jpg" alt="Empanadas assadas com borda trançada"></div>
+ <div class="tx">
+  <span class="lbl" data-abre="0">Padaria e confeitaria · Campo Grande</span>
+  <h1 data-abre="1">Pão da Vida</h1>
+  <p data-abre="2">Sanduíches, empanadas, folhado e salgados. Veja o que tem e peça pelo WhatsApp.</p>
+  <div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5567984330702?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn cl" href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</header>
+<div class="faixa"><div class="in"><b>4,5</b><span>nota no Google, com 675 avaliações de clientes</span></div></div>
+<section class="vit" id="vitrine"><div class="in">
+ <span class="lbl">Da vitrine</span><h2>O que tem na casa</h2>
+ <p class="sub">Toque em "Pedir este" e a mensagem já sai pronta no WhatsApp. Os valores a gente passa na conversa.</p>
+ <div class="cards">
+<article class="card"><div data-entra="foto"><div class="pic"><img src="img/fl-sanduiche.jpg" alt="Sanduíches na bandeja" loading="lazy"></div></div><div class="cb"><span class="num">01</span><h3>Sanduíches na bandeja</h3><p>Fileira de sanduíches com folhas, frios e queijo à mostra, na vitrine.</p><a data-btn class="btn-card" href="https://wa.me/5567984330702?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20sandu%C3%ADches%20na%20bandeja.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div data-entra="foto"><div class="pic"><img src="img/emp-meio.jpg" alt="Empanadas assadas" loading="lazy"></div></div><div class="cb"><span class="num">02</span><h3>Empanadas assadas</h3><p>Massa dourada com a borda trançada.</p><a data-btn class="btn-card" href="https://wa.me/5567984330702?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20empanadas%20assadas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div data-entra="foto"><div class="pic"><img src="img/fl-folhado.jpg" alt="Folhado assado com ervas" loading="lazy"></div></div><div class="cb"><span class="num">03</span><h3>Folhado assado com ervas</h3><p>Folhado dourado, com ervas por cima, servido no prato.</p><a data-btn class="btn-card" href="https://wa.me/5567984330702?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20folhado%20assado%20com%20ervas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div data-entra="foto"><div class="pic"><img src="img/fl-bolinhos.jpg" alt="Bolinhos dourados" loading="lazy"></div></div><div class="cb"><span class="num">04</span><h3>Bolinhos dourados</h3><p>Salgados fritos, bem dourados.</p><a data-btn class="btn-card" href="https://wa.me/5567984330702?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20bolinhos%20dourados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div data-entra="foto"><div class="pic"><img src="img/tort.jpg" alt="Tortinha com limão" loading="lazy"></div></div><div class="cb"><span class="num">05</span><h3>Tortinha com limão</h3><p>Tortinha com fatias de limão por cima.</p><a data-btn class="btn-card" href="https://wa.me/5567984330702?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20tortinha%20com%20lim%C3%A3o.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+
+ </div></div></section>
+<section class="casa"><div class="in">
+ <div data-entra="foto"><div class="pic"><img src="img/rua.jpg" alt="Calçada com mesas vermelhas ao lado da padaria" loading="lazy"></div></div>
+ <div><span class="lbl">A casa</span><h2>Café da manhã com mesa na calçada</h2>
+ <p data-palavras>A porta abre às 5h30 de segunda a sexta. Tem mesinha lá fora para o café ou para esperar o pedido.</p>
+ <address>R. Iguassu, 225 - Amambai<br>Campo Grande - MS</address></div>
+</div></section>
+<section class="gal"><div class="in"><span class="lbl" style="color:var(--crosta-e)">De perto</span><h2>Um pouco do que sai do forno</h2><div class="grid">
+<div class="g g0"><img src="img/sand-dir.jpg" alt="" loading="lazy"></div>
+<div class="g g1"><img src="img/boli-perto.jpg" alt="" loading="lazy"></div>
+<div class="g g2"><img src="img/folhado-perto.jpg" alt="" loading="lazy"></div>
+<div class="g g3"><img src="img/emp-perto.jpg" alt="" loading="lazy"></div>
+<div class="g g4"><img src="img/tort-perto.jpg" alt="" loading="lazy"></div>
+<div class="g g5"><img src="img/sand-todos.jpg" alt="" loading="lazy"></div>
+
+</div></div></section>
+<section class="dep"><div class="in"><span class="lbl">No Google</span><h2>Quem deu 5 estrelas</h2><div class="dgrid">
+ <blockquote data-entra="sobe">“Uma delícia! Atendimento maravilhoso, comida boa e com preço super justo. O cappucino ENORME! Gostei demais, voltarei mais vezes.”<cite>Vívian M. · no Google</cite></blockquote>
+ <blockquote data-entra="sobe">“Um ambiente maravilhoso, atendentes simpáticos e atenciosos, salgados gostosos, vale muito a pena!!”<cite>Paula R. · no Google</cite></blockquote>
+</div></div></section>
+<section class="ped" id="pedido"><div class="in"><span class="lbl">Monte o pedido</span><h2>Escolha e mande no WhatsApp</h2>
+<p>Marque o que você quer, a mensagem se escreve sozinha.</p>
+<form data-pedido="5567984330702" data-oi="Oi, Pão da Vida! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+ <fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="sanduíches na bandeja" checked>Sanduíches na bandeja</label>
+<label><input type="checkbox" value="empanadas assadas">Empanadas assadas</label>
+<label><input type="checkbox" value="folhado assado com ervas">Folhado assado com ervas</label>
+<label><input type="checkbox" value="bolinhos dourados">Bolinhos dourados</label>
+<label><input type="checkbox" value="tortinha com limão">Tortinha com limão</label>
+
+ </fieldset>
+ <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+ <p data-msg aria-live="polite">Oi, Pão da Vida! Vim pelo site e quero fazer um pedido.</p>
+ <a data-btn data-envia class="btn-env" href="https://wa.me/5567984330702" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+</form></div></section>
+<section class="duv"><div class="in"><h2>Dúvidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site ou toque em "Pedir este" em qualquer item. A mensagem abre pronta no WhatsApp.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sexta, das 5h30 às 20h. Sábado, das 5h30 às 12h. Domingo, das 6h30 às 12h.</p></details>
+<details><summary>Dá para ir até a padaria?</summary><p>Dá sim: R. Iguassu, 225, no bairro Amambai, em Campo Grande.</p></details>
+</div></section>
+<section class="hor"><div class="in"><h2>Horário e endereço</h2>
+<ul><li><span>Segunda a sexta</span><span>5h30 às 20h</span></li><li><span>Sábado</span><span>5h30 às 12h</span></li><li><span>Domingo</span><span>6h30 às 12h</span></li></ul>
+<p class="end">R. Iguassu, 225 - Amambai<br>Campo Grande - MS, 79005-350</p>
+<a data-btn class="btn" href="https://wa.me/5567984330702?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></section>
+<footer>Padaria Panificadora e Confeitaria Pão da Vida · Campo Grande - MS</footer>
+<a class="fixo" id="fixo" href="https://wa.me/5567984330702?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>const f=document.getElementById('fixo');const t=()=>f.classList.toggle('on',scrollY>700);addEventListener('scroll',t,{passive:true});t();</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
